@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Adapter RewriteBase selon votre configuration :
+# - Sous-dossier : RewriteBase /Sen%20reservation/public/
+# - Racine virtuelle : RewriteBase /
+RewriteBase /Sen%20reservation/public/
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]
